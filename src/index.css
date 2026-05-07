@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+
+.text-gold { color: #f5b301; }
+.bg-gold { background-color: #f5b301; }
+.border-border { border-color: rgba(255,255,255,0.08); }
+.bg-card { background-color: rgba(255,255,255,0.03); }
+.text-muted-foreground { color: rgba(255,255,255,0.6); }
+.bg-primary { background-color: #0ea5e9; }
+.text-primary { color: #0ea5e9; }
+.text-primary-foreground { color: #0b1220; }
+.bg-secondary { background-color: rgba(255,255,255,0.08); }
+.text-secondary-foreground { color: #fff; }
+.bg-accent { background-color: #f97316; }
+.text-accent-foreground { color: #fff; }
+.bg-destructive { background-color: #ef4444; }
+.text-destructive-foreground { color: #fff; }
